@@ -5,7 +5,7 @@ My solutions for [Advent of Code](https://adventofcode.com/) puzzles, written in
 ## Approach
 
 - **Solved blind** - I work through each puzzle without looking at other solutions
-- **AI use** - No AI use to help with puzzle logic (unless indicated otherwise in the notebook). I ask AI questions on Code syntax and Python behavior. All code written by me. AI used to review notebooks once they're done
+- **AI use** - No AI use to help with puzzle logic (unless indicated otherwise in the notebook). I ask AI questions on Code syntax and Python behavior. All code written by me. AI used to review notebooks once they're done and to maintain the Github repo
 
 ## Structure
 
